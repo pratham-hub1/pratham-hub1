@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Pratham Soni</title>
+  <desc id="desc">A quiet midnight-blue composition with abstract layered curves and understated typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101822"/><stop offset=".55" stop-color="#131E2B"/><stop offset="1" stop-color="#25384C"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#111B28"/><stop offset=".46" stop-color="#445B72"/><stop offset=".70" stop-color="#26374A"/><stop offset="1" stop-color="#0D1520"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#627C93"/><stop offset=".44" stop-color="#2C4055"/><stop offset="1" stop-color="#101A26"/>
+    </linearGradient>
+    <radialGradient id="light" cx="80%" cy="0%" r="75%">
+      <stop stop-color="#809BB2" stop-opacity=".22"/><stop offset="1" stop-color="#809BB2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade"><stop stop-color="#101822"/><stop offset=".42" stop-color="#101822" stop-opacity=".88"/><stop offset=".72" stop-color="#101822" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <path fill="url(#bg)" d="M0 0H1200V320H0Z"/>
+    <path fill="url(#light)" d="M0 0H1200V320H0Z"/>
+    <path d="M506 347C750 336 742 105 970 72C1081 56 1152 8 1231-76L1250 350Z" fill="url(#fold)"/>
+    <path d="M646 350C850 310 805 130 1018 98C1112 84 1173 30 1234-49L1245 352Z" fill="url(#silk)"/>
+    <path d="M765 347C925 309 915 185 1070 150C1159 130 1202 80 1230 30L1250 350Z" fill="url(#fold)"/>
+    <path d="M913 350C1030 300 1030 243 1158 200C1195 187 1220 166 1240 145L1250 350Z" fill="#172638"/>
+    <path d="M646 350C850 310 805 130 1018 98C1112 84 1173 30 1234-49" fill="none" stroke="#8BA6BA" stroke-opacity=".19" stroke-width="1.4"/>
+    <path fill="url(#shade)" d="M0 0H1200V320H0Z"/>
+    <text x="66" y="151" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="60" font-weight="500" letter-spacing="-2">Pratham Soni</text>
+    <text x="69" y="198" fill="#AAB9C8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="23" letter-spacing=".1">AI, software &amp; the things in between.</text>
+    <path d="M69 236H115" stroke="#879EAF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

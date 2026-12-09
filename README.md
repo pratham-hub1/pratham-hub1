@@ -17,7 +17,6 @@ Lately, I've been exploring how AI agents can be evaluated and how we can make t
 | [**Engram**](https://github.com/pratham-hub1/Engram) | A solo project exploring how AI can retain engineering decisions and trace answers back to source evidence. |
 | [**LabelProof**](https://github.com/pratham-hub1/LabelProof) | A team-built label compliance prototype combining multimodal extraction, verification and rule-based checks. |
 | [**NutriBin**](https://github.com/pratham-hub1/NutriBin) | An IoT and ML backend for compost monitoring, anomaly detection and stage estimation. |
-| [**GlobeTrotter**](https://github.com/pratham-hub1/GlobeTrotter) | A multi-city trip planning application built during a hackathon. |
 
 [Explore all repositories](https://github.com/pratham-hub1?tab=repositories)
 
